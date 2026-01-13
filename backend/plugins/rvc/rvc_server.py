@@ -1,5 +1,7 @@
 import os
 import sys
+sys.path.append(os.path.abspath(os.path.dirname(__file__)))
+
 import logging
 import json
 from typing import Optional, List, Dict
@@ -291,5 +293,5 @@ async def download_model(request: ModelDownloadRequest):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="localhost", port=8001)
+    uvicorn.run(app, host="localhost", port=8041)
     

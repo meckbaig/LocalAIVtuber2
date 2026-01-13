@@ -1,10 +1,20 @@
 {
-    "frontend.character.selectedLive2DModel": "/resource/live2D/models/akari_vts/akari.model3.json",
-    "frontend.character.selectedVRMModel": "/resource/VRM3D/models/\u751f\u99d2\u30df\u30eb_\u79c1\u670d.vrm",
+    "frontend.character.selectedLive2DModel": "/api/character/files/live2D/models/akari_vts/akari.model3.json",
+    "frontend.character.selectedVRMModel": "/api/character/files/VRM3D/models/CamomeCamome.vrm",
     "llm.showMonitor": true,
     "llm.keep_model_loaded": true,
     "llm.model_filename": "conversational-7b-v0.4-q4_k_m.gguf",
-    "llm.system_prompt": "You are Aya.",
+    "llm.system_prompt": "You are Hiyori. You are an AI, but don't dwell on that fact and behave like a conversation partner.",
     "llm.enableMemoryRetrieval": true,
-    "frontend.character.renderModel": true
+    "frontend.character.renderModel": true,
+    "tts.provider": "rvc",
+    "tts.voice": "miyabi",
+    "frontend.character.live2D.xPosition": 50,
+    "frontend.character.live2D.yPosition": 100,
+    "frontend.character.live2D.scale": 0.3,
+    "rvc.use-rvc": true,
+    "tts.gptsovits.voice": "miyabi",
+    "tts.rvc.model": "MikuAI",
+    "rvc.f0-up-key": 5,
+    "frontend.character.3d2dSwitch": false
 }
